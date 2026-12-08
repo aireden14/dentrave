@@ -19,9 +19,9 @@ ALLOWED_EXTERNAL = set(DONATE.values()) | {
     "https://t.me/dentraveai",
     "https://www.twitch.tv/dentraveai",
 }
-# Адреса для приёма крипты, присланные Денисом 08.11.2026, дословно. Только получение, никаких ключей и seed-фраз.
+# Адреса для приёма крипты, присланные Денисом 08.11.2026 (TRC20 заменён 09.12.2026), дословно. Только получение, никаких ключей и seed-фраз.
 CRYPTO = {
-    "trc20": "TDuJiTeJf99t3fX841AN2d82nYBekGzvTZ",
+    "trc20": "TNMvwX8m2CzmyxYGAE7Txo7htySorQYi8B",
     "evm": "0x8A94851Ca0f415101533F7eCD9D9f8a379725265",
     "solana": "FCLWTr9eG371x26NEVd2N9ucoYqgGYzqdayM4wzNDB7k",
     "btc": "bc1q7mzrccc0u37mglz9jafmezpzfsd84qvfvjjr7j",
