@@ -14,7 +14,7 @@
 
 <script>(()=>{
  // Downloads the room page and shows real progress: bytes received / known size of scene.html.
- const SIZE=3776568,SRC='scene.html?v=0f8f18992815',bar=document.getElementById('loadbar'),txt=document.getElementById('loadtxt'),box=document.getElementById('load')
+ const SIZE=3776727,SRC='scene.html?v=f13323137764',bar=document.getElementById('loadbar'),txt=document.getElementById('loadtxt'),box=document.getElementById('load')
  const mb=n=>(n/1048576).toFixed(1).replace('.',',')
  function show(got){const f=Math.min(got/SIZE,1),p=Math.floor(f*85);bar.style.width=p+'%';box.setAttribute('aria-valuenow',p);txt.textContent=`Загрузка ${p}% · ${mb(got)} из ${mb(SIZE)} МБ`}
  function fail(){txt.textContent='Не получилось загрузить комнату. Проверьте интернет.';let b=document.createElement('button');b.textContent='Попробовать снова';b.onclick=()=>location.reload();txt.after(b)}
@@ -27,7 +27,7 @@
    html=new TextDecoder().decode(await new Blob(parts).arrayBuffer())
   }else html=await r.text()
   show(SIZE)
-  document.open();document.write(html);document.close()
+  try{document.open();document.write(html);document.close()}catch(e){location.replace(SRC)}
  }
  show(0);run().catch(fail)
 })()</script>

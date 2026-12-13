@@ -33,7 +33,8 @@ nav{bottom:calc(10px + env(safe-area-inset-bottom));padding:3px;gap:0}nav button
 </style>
 <div id="load" role="progressbar" aria-label="Загрузка комнаты" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><div class="lw"><small>3D ПРОГУЛКА</small><b>Комната</b><div class="bar"><i id="loadbar" style="width:85%"></i></div><span id="loadtxt">Готовим комнату 85%</span></div></div>
 <canvas id="view"></canvas><script>(()=>{const bar=document.getElementById('loadbar'),txt=document.getElementById('loadtxt'),box=document.getElementById('load')
-window.loadStep=f=>{const p=Math.floor(85+f*14);bar.style.width=p+'%';box.setAttribute('aria-valuenow',p);txt.textContent='Готовим комнату '+p+'%'}
+setTimeout(()=>{if(!window.__loadSeen&&!window.room?.ready&&!/scene\.html$/.test(location.pathname))location.replace('scene.html')},30000)
+window.loadStep=f=>{window.__loadSeen=1;const p=Math.floor(85+f*14);bar.style.width=p+'%';box.setAttribute('aria-valuenow',p);txt.textContent='Готовим комнату '+p+'%'}
 window.loadDone=()=>{bar.style.width='100%';txt.textContent='Готово 100%';box.setAttribute('aria-valuenow',100);setTimeout(()=>{box.classList.add('out');setTimeout(()=>box.style.display='none',550)},250)}})()</script><header><small>3D ПРОГУЛКА</small>Комната</header>
 <aside>
 <button id="gear" title="Показать или убрать технику" aria-label="Съёмочная техника" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="m15 10 7-4v12l-7-4z"/></svg><span>Техника</span></button>
