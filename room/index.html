@@ -1,5 +1,5 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' data:; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' data: blob:; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' data:; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' data: blob: https://hub.dentrave.com; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
 <title>Комната • 8355</title><style>html,body{margin:0;background:#292823}#load{position:fixed;inset:0;z-index:50;background:#292823;display:grid;place-items:center;color:#fff;font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif;transition:opacity .5s;-webkit-user-select:none;user-select:none}
 #load.out{opacity:0;pointer-events:none}
 #load .lw{width:min(340px,76vw)}
@@ -14,7 +14,7 @@
 
 <script>(()=>{
  // Downloads the room page and shows real progress: bytes received / known size of scene.html.
- const SIZE=3776727,SRC='scene.html?v=f13323137764',bar=document.getElementById('loadbar'),txt=document.getElementById('loadtxt'),box=document.getElementById('load')
+ const SIZE=3777704,SRC='scene.html?v=9ace74e02eca',bar=document.getElementById('loadbar'),txt=document.getElementById('loadtxt'),box=document.getElementById('load')
  const mb=n=>(n/1048576).toFixed(1).replace('.',',')
  function show(got){const f=Math.min(got/SIZE,1),p=Math.floor(f*85);bar.style.width=p+'%';box.setAttribute('aria-valuenow',p);txt.textContent=`Загрузка ${p}% · ${mb(got)} из ${mb(SIZE)} МБ`}
  function fail(){txt.textContent='Не получилось загрузить комнату. Проверьте интернет.';let b=document.createElement('button');b.textContent='Попробовать снова';b.onclick=()=>location.reload();txt.after(b)}
