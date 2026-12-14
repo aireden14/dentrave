@@ -19,6 +19,7 @@ ALLOWED_EXTERNAL = set(DONATE.values()) | {
     "https://www.youtube.com/@DenTrave",
     "https://t.me/dentraveai",
     "https://www.twitch.tv/dentraveai",
+    "https://t.me/Dentravevpnbot?start=PKZG43CGM",  # VPN, партнёрская ссылка «Сайт поддержки» (15.12.2026)
 }
 # Адреса для приёма крипты, присланные Денисом 08.11.2026 (TRC20 заменён 09.12.2026), дословно. Только получение, никаких ключей и seed-фраз.
 CRYPTO = {
@@ -66,6 +67,8 @@ for tag, a in p.tags:
                 if href == v: seen_donate.add(k)
         else:
             if not (ROOT / href.split("?")[0].split("#")[0]).exists(): fail(f"битая внутренняя ссылка: {href}")
+if "https://t.me/Dentravevpnbot?start=PKZG43CGM" not in (ROOT / "index.html").read_text(encoding="utf-8"):
+    fail("в index.html нет кнопки VPN с персональной ссылкой")
 for k in DONATE:
     if k not in seen_donate: fail(f"в index.html нет ссылки на донат «{k}» ({DONATE[k]})")
 
