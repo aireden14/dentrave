@@ -13,6 +13,7 @@ DONATE = {
     "cloudtips": "https://pay.cloudtips.ru/p/e88f9b66",
     "destream": "https://destream.net/live/DenTrave/donate",
     "boosty": "https://boosty.to/dentrave",
+    "donationalerts": "https://www.donationalerts.com/r/dentrave",  # прислал Денис 15.12.2026
 }
 ALLOWED_EXTERNAL = set(DONATE.values()) | {
     "https://www.youtube.com/@DenTrave",
