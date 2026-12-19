@@ -1,7 +1,7 @@
 #!/bin/sh
 # Выкладка dentrave.com на сервер bots-1 (Hetzner, 78.18.13.247).
 # Сайт раздаёт Caddy из /opt/bots/dentrave-site (блок dentrave.com в /opt/bots/caddy/Caddyfile).
-# /vpn Caddy перекидывает на https://vpn.dentrave.com (сервер VPN, 109.120.176.253).
+# VPN-сайт - отдельный поддомен vpn.dentrave.com (сервер 109.120.176.253), к этому сайту не относится.
 # Выкладываются только закоммиченные файлы; служебные файлы и папка vpn/ не попадают.
 set -e
 cd "$(dirname "$0")"
